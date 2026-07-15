@@ -1,0 +1,44 @@
+html,body{
+    margin: 0;
+    padding: 0;
+    height: 100%;
+}
+*{  
+    box-sizing: border-box;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+form{
+    min-width: 420px;
+    width: fit-content;
+    padding: 30px;
+}
+h1{
+    text-align: center;
+}
+label{
+    text-align: left;
+}
+input{
+    border: 3px solid black;
+    border-radius: 4px;
+    width: 100%;
+    padding: 1em 0;
+}
+button{
+    padding: 1em 0;
+    width: 100%;
+    border-radius: 4px;
+    background-color: gray;
+    color: white;
+    font-weight: bold;
+}
+p{
+    text-align: center;
+}

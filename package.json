@@ -1,0 +1,20 @@
+{
+  "name": "age-calculator-npm",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "js-datepicker": "^5.18.4",
+    "luxon": "^3.7.2"
+  },
+  "devDependencies": {
+    "vite": "^8.1.4"
+  }
+}
